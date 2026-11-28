@@ -31,6 +31,7 @@ WordPress Full Site Editing block theme: theme.json v3, templates, parts, patter
 
 ### Other plugins
 
+- [Rightsight English Level Test](https://github.com/lawrancebabu/rightsight-english-test) — timed CEFR English placement test with lead capture and a downloadable assessment report card
 - [Smart Banner](https://github.com/lawrancebabu/smart-banner) — stackable announcement banners with scheduling, live countdowns, drag-to-reorder and remembered dismissals
 - [Auth Gate Popup](https://github.com/lawrancebabu/auth-gate-popup) — non-dismissible login/registration popup with a WooCommerce add-to-cart gate
 - [Custom Reset Password](https://github.com/lawrancebabu/custom-reset-password) — themed front-end reset page with a strength meter and browser-generated password suggestions
